@@ -6,6 +6,14 @@
   "default_workspace_padding": 8,
   "default_container_padding": 4,
   "border": true,
+  "ignore_rules": [
+    { "kind": "Exe", "id": "AfterFX.exe", "matching_strategy": "Equals" },
+    { "kind": "Exe", "id": "Photoshop.exe", "matching_strategy": "Equals" },
+    { "kind": "Exe", "id": "Illustrator.exe", "matching_strategy": "Equals" },
+    { "kind": "Exe", "id": "CamiesVideoPlayer.exe", "matching_strategy": "Equals" },
+    { "kind": "Exe", "id": "blender.exe", "matching_strategy": "Equals" },
+    { "kind": "Exe", "id": "Adobe Media Encoder.exe", "matching_strategy": "Equals" }
+  ],
   "border-implementation": "Native",
   "boarder_style": "System",
   "border_width": 3,
